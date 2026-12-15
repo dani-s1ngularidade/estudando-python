@@ -1,0 +1,7 @@
+p = float(input('Digite o preço do produto: R$ '))
+d = float(input('Valor do desconto aplicado (%): '))
+a = float(input('Valor do aumento aplicado (%): '))
+# vista = p-(p*d/100)
+# prazo = p+(p*a/100)
+print('O preço a vista é: {:.2f}'.format(p-(p*d/100)))
+print('O preço a prazo é: {:.2f}'.format(p+(p*a/100)))

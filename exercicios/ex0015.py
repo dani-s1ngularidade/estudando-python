@@ -1,0 +1,8 @@
+print('-'*34)
+print('Calculadora de aluguel de veículo')
+print('-'*34)
+dias = int(input('Informe a quantidade de dias de aluguel: '))
+km = float(input('Informe a quantidade de km percorridos: '))
+print('='*20)
+p = (dias * 60)+(km * 0.15)
+print('O total é: R${:.2f}'.format(p))

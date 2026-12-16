@@ -9,4 +9,4 @@ nomes = [n1, n2, n3, n4]
 sorteio = choice(nomes)
 
 print('Nome do Sorteado:', sorteio)
-# print(f"Nome sorteado: {sorteado}")
+

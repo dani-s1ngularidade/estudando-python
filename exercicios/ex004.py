@@ -7,3 +7,5 @@ print('É maiúscula?', a.isupper())
 print('É minúscula?', a.islower())
 print('É digito?', a.isdigit())
 print('É ascii?', a.isascii())
+print('É capitalizada?', a.istitle())
+

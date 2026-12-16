@@ -23,4 +23,7 @@ print('Analisando...')
 print('Seu nome em maiúsculo é {}'.format(nome.upper()))
 print('Seu nome em minúsculo é {}'.format(nome.lower()))
 print('Seu nome tem ao todo: {} caracteres'.format(len(nome) - nome.count(' ')))
-print('Seu primeiro nome tem {} caracteres'.format(nome.find(' ')))
+print('Seu primeiro nome é {} e tem {} caracteres'.format(grupos[0], len(grupos[0])))
+
+print('*Seu primeiro nome tem {} caracteres'.format(nome.find(' ')))
+# o metodo find foi um truque de lógica. Se digitar apenas o primeiro nome vai retornar -1

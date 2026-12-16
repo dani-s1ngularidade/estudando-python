@@ -8,10 +8,10 @@ print('== Fatiamento ==')
 print(frase [9])
 print(frase [9:14])
 print(frase [9:21])
-print(frase[9:21:2])
+print(frase[9:21:2]) #pula de 2 em 2
 print(frase[:5])
 print(frase[15:])
-print(frase[9::3])
+print(frase[9::3]) #aninhamento: parte 1> 9: / parte 2> :3 da parte 1
 
 print('-'*30)
 
@@ -53,4 +53,3 @@ print('-'*30)
 print('== Junção ==')
 
 print('Join:', '-'.join(lista))
-

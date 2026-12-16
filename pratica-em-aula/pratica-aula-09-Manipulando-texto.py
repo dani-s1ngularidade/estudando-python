@@ -12,7 +12,7 @@ print(frase[9:21:2]) #pula de 2 em 2
 print(frase[:5])
 print(frase[15:])
 print(frase[::2]) # do inicio ao fim, pula de 2 em 2
-print(frase[9::3]) #aninhamento: parte 1> 9: / parte 2> :3 da parte 1
+print(frase[9::3]) #aninhamento: trecho a é 9: / trecho b é :3 do trecho a
 
 print('-'*30)
 
@@ -47,6 +47,7 @@ print('== Divisão ==')
 
 lista = frase.split()
 print('Join:', lista)
+print('Ache o caracter 3 do item 2:', lista[2][3])
 
 print('-'*30)
 

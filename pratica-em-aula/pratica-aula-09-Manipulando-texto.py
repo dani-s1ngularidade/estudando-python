@@ -1,5 +1,5 @@
 # Sting ou cadeia de cacteres
-frase = 'Curso em Video Python'
+frase = 'Curso em Vídeo Python'
 frase2 = '   Aprenda Python  '
 
 # Slicing ou Fatiamento
@@ -11,6 +11,7 @@ print(frase [9:21])
 print(frase[9:21:2]) #pula de 2 em 2
 print(frase[:5])
 print(frase[15:])
+print(frase[::2]) # do inicio ao fim, pula de 2 em 2
 print(frase[9::3]) #aninhamento: parte 1> 9: / parte 2> :3 da parte 1
 
 print('-'*30)
@@ -53,3 +54,20 @@ print('-'*30)
 print('== Junção ==')
 
 print('Join:', '-'.join(lista))
+
+print('-'*30)
+
+# Mixando
+print('== Fazendo um Mix ==')
+
+print('upper + count:', frase.upper().count('O'))
+
+print('-'*30)
+# Texto longo usa """
+
+print('== Texto longo ==')
+
+print("""Lorem Ipsum is simply dummy text of 
+the printing and typesetting industry. 
+Lorem Ipsum has been the industry's standard 
+dummy text ever since 1966.""")
